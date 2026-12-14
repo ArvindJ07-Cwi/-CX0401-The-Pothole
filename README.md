@@ -1,4 +1,4 @@
-# React + TypeScript + Vite
+<img width="1200" height="802" alt="image" src="https://github.com/user-attachments/assets/5e0cb23f-0428-4851-8e61-d22c817a8f38" /># React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
@@ -30,3 +30,4 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+PR Sentinel integration testings..
